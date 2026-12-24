@@ -1,0 +1,11 @@
+JOGOS NO IPHONE
+
+1. Enviar para o GitHub
+   - Abra https://github.com/rodrigem01/jogos-iphone/upload/main no Chrome ou no Edge.
+   - Abra esta pasta (Jogos iPhone), aperte Ctrl+A e arraste TUDO para a página, com as pastas astro-duke e bastiao inteiras.
+   - Espere carregar e clique em Commit changes.
+
+2. Instalar no iPhone
+   - Espere uns 3 minutos e abra no Safari: https://rodrigem01.github.io/jogos-iphone/
+   - Tem que aparecer "Meus jogos". Toque em um jogo.
+   - Compartilhar > Adicionar à Tela de Início. Repita para o outro jogo.
