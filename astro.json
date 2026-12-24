@@ -1,0 +1,1 @@
+{"name": "Astro Duke 2D", "short_name": "Astro Duke", "start_url": "./astro.html", "scope": "./", "display": "standalone", "orientation": "any", "background_color": "#05080f", "theme_color": "#05080f", "icons": [{"src": "astro-180.png", "sizes": "180x180", "type": "image/png"}, {"src": "astro-512.png", "sizes": "512x512", "type": "image/png"}], "id": "astro"}
